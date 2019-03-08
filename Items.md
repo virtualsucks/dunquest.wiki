@@ -5,7 +5,7 @@ Items in DunQuest have 3 attributes that diversify the game's overall feel. Thos
 * `const char* name` - it's not really that useful. i added it to aid in identifying the object.
 * `int weight` - the weight of the object is applied to the player's `maxweight` and it gives the game some realism
 * `int power` - once equipped, the item will up the user's `strength` attribute
-
+* `int x` and `int y` - position of the item in the current room
 ***
 
 ## Item list!
